@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_read_image_text">Read text in images</string>
+    <string name="settings_read_image_text_desc">For models that cannot see images, the text in your pictures and screenshots is read on this phone and sent instead. Works offline.</string>
+    <string name="chat_attachment_read_as_text">This model cannot see images, so only the text in them is sent.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_read_image_text">"读取图片中的文字"</string>
+    <string name="settings_read_image_text_desc">"对于无法看到图片的模型，会在此手机上读取图片和截图中的文字并改为发送文字。可离线使用。"</string>
+    <string name="chat_attachment_read_as_text">"此模型无法看到图片，因此只发送其中的文字。"</string>
+</resources>

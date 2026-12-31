@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_read_image_text">"خواندن متن تصاویر"</string>
+    <string name="settings_read_image_text_desc">"برای مدل‌هایی که تصویر نمی‌بینند، متن عکس‌ها و تصاویر صفحه روی این گوشی خوانده و به‌جای آن‌ها فرستاده می‌شود. آفلاین کار می‌کند."</string>
+    <string name="chat_attachment_read_as_text">"این مدل تصاویر را نمی‌بیند، بنابراین فقط متن آن‌ها فرستاده می‌شود."</string>
+</resources>

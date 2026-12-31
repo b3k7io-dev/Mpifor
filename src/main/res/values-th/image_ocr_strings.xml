@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_read_image_text">"อ่านข้อความในรูปภาพ"</string>
+    <string name="settings_read_image_text_desc">"สำหรับโมเดลที่มองไม่เห็นรูปภาพ ข้อความในรูปและภาพหน้าจอจะถูกอ่านบนโทรศัพท์นี้แล้วส่งแทน ใช้งานได้แบบออฟไลน์"</string>
+    <string name="chat_attachment_read_as_text">"โมเดลนี้มองไม่เห็นรูปภาพ จึงส่งเฉพาะข้อความในภาพ"</string>
+</resources>

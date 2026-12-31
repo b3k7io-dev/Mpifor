@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_read_image_text">"이미지 속 텍스트 읽기"</string>
+    <string name="settings_read_image_text_desc">"이미지를 볼 수 없는 모델에는 사진과 스크린샷 속 텍스트를 이 휴대폰에서 읽어 대신 보냅니다. 오프라인에서도 작동합니다."</string>
+    <string name="chat_attachment_read_as_text">"이 모델은 이미지를 볼 수 없어 그 안의 텍스트만 전송됩니다."</string>
+</resources>

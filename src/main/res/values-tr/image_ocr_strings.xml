@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_read_image_text">"Görsellerdeki metni oku"</string>
+    <string name="settings_read_image_text_desc">"Görselleri göremeyen modeller için fotoğraf ve ekran görüntülerindeki metin bu telefonda okunur ve onların yerine gönderilir. Çevrimdışı çalışır."</string>
+    <string name="chat_attachment_read_as_text">"Bu model görselleri göremez, bu yüzden yalnızca içlerindeki metin gönderilir."</string>
+</resources>
