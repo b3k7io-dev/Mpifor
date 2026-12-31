@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="settings_read_image_text">"ছবির লেখা পড়ুন"</string>
-    <string name="settings_read_image_text_desc">"যে মডেল ছবি দেখতে পায় না, তাদের জন্য আপনার ছবি ও স্ক্রিনশটের লেখা এই ফোনে পড়া হয় এবং পাঠানো হয়। অফলাইনেও কাজ করে।"</string>
-    <string name="chat_attachment_read_as_text">"এই মডেল ছবি দেখতে পায় না, তাই শুধু লেখা পাঠানো হয়।"</string>
-</resources>

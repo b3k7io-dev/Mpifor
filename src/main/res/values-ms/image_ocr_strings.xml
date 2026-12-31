@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="settings_read_image_text">"Baca teks dalam imej"</string>
-    <string name="settings_read_image_text_desc">"Untuk model yang tidak dapat melihat imej, teks dalam foto dan tangkapan skrin anda dibaca pada telefon ini dan dihantar sebagai gantinya. Berfungsi luar talian."</string>
-    <string name="chat_attachment_read_as_text">"Model ini tidak dapat melihat imej, jadi hanya teks di dalamnya dihantar."</string>
-</resources>

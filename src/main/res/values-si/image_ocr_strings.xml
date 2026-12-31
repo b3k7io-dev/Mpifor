@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="settings_read_image_text">"පින්තූරවල පෙළ කියවන්න"</string>
-    <string name="settings_read_image_text_desc">"පින්තූර දැකිය නොහැකි ආකෘති සඳහා, ඔබේ ඡායාරූප හා තිර රූවල පෙළ මෙම දුරකථනයේ කියවා ඒ වෙනුවට යවයි. අන්තර්ජාලය නොමැතිව ද ක්‍රියා කරයි."</string>
-    <string name="chat_attachment_read_as_text">"මෙම ආකෘතියට පින්තූර දැකිය නොහැකි බැවින් ඒවායේ පෙළ පමණක් යවයි."</string>
-</resources>

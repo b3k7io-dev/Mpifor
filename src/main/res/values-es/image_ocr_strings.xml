@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="settings_read_image_text">"Leer texto en imágenes"</string>
-    <string name="settings_read_image_text_desc">"Con modelos que no ven imágenes, el texto de tus fotos y capturas se lee en este teléfono y se envía en su lugar. Funciona sin conexión."</string>
-    <string name="chat_attachment_read_as_text">"Este modelo no puede ver imágenes, así que solo se envía el texto que contienen."</string>
-</resources>

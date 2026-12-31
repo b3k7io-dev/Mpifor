@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="settings_read_image_text">"छवियों में टेक्स्ट पढ़ें"</string>
-    <string name="settings_read_image_text_desc">"जो मॉडल छवियां नहीं देख सकते, उनके लिए आपकी तस्वीरों और स्क्रीनशॉट का टेक्स्ट इस फ़ोन पर पढ़कर भेजा जाता है। ऑफ़लाइन भी काम करता है।"</string>
-    <string name="chat_attachment_read_as_text">"यह मॉडल छवियां नहीं देख सकता, इसलिए केवल उनका टेक्स्ट भेजा जाता है।"</string>
-</resources>

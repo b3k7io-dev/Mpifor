@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="settings_read_image_text">"Basahin ang text sa mga larawan"</string>
-    <string name="settings_read_image_text_desc">"Para sa mga model na hindi nakakakita ng larawan, binabasa sa teleponong ito ang text sa mga litrato at screenshot mo at ipinapadala iyon sa halip. Gumagana offline."</string>
-    <string name="chat_attachment_read_as_text">"Hindi nakakakita ng larawan ang model na ito, kaya text lang sa mga ito ang ipinapadala."</string>
-</resources>
