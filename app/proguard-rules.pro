@@ -1,0 +1,3 @@
+-keep class com.bekode.app.asr.TinyAsrNative { *; }
+-keep class com.bekode.app.core.** { *; }
+-keep class com.bekode.app.llm.** { *; }
